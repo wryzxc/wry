@@ -1,0 +1,119 @@
+// ============================================
+// Skills - 技能样式
+// ============================================
+
+.skills {
+  padding: $spacing-20 0;
+  background-color: $color-bg-secondary;
+  
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: $spacing-8;
+    
+    @include respond-to('mobile') {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  &__group {
+    @include card;
+    padding: $spacing-6;
+    animation: fadeInUp 0.6s ease;
+    
+    &:nth-child(2) {
+      animation-delay: 0.1s;
+    }
+    
+    &:nth-child(3) {
+      animation-delay: 0.2s;
+    }
+  }
+  
+  &__category {
+    display: flex;
+    align-items: center;
+    gap: $spacing-3;
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-6;
+    color: $color-primary;
+    padding-bottom: $spacing-4;
+    border-bottom: 2px solid rgba($color-primary, 0.1);
+    
+    i {
+      font-size: $font-size-xl;
+    }
+  }
+  
+  &__list {
+    // List container
+  }
+}
+
+// Skill Item - 技能项
+.skill {
+  &__item {
+    margin-bottom: $spacing-5;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+  
+  &__header {
+    display: flex;
+    align-items: center;
+    margin-bottom: $spacing-2;
+    
+    i {
+      font-size: $font-size-lg;
+      margin-right: $spacing-3;
+      color: $color-primary;
+      width: 20px;
+      text-align: center;
+    }
+  }
+  
+  &__name {
+    flex: 1;
+    font-weight: $font-weight-medium;
+    color: $color-text;
+  }
+  
+  &__level {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-primary;
+    min-width: 40px;
+    text-align: right;
+  }
+  
+  &__bar {
+    height: 10px;
+    background-color: $color-bg-tertiary;
+    border-radius: $radius-full;
+    overflow: hidden;
+    margin-left: 32px; // Align with text
+  }
+  
+  &__progress {
+    height: 100%;
+    background: linear-gradient(90deg, $color-primary-light, $color-primary);
+    border-radius: $radius-full;
+    width: 0;
+    transition: width 1s ease-out;
+  }
+}
+
+// Animation
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

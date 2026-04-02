@@ -1,0 +1,22 @@
+{
+  "name": "personal-portfolio-website",
+  "version": "1.0.0",
+  "description": "个人介绍网站 - 广东科学技术职业学院商学院商务数据分析与应用专业",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "sass": "^1.69.0"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "data-analysis"
+  ],
+  "author": "广东科学技术职业学院商学院学生",
+  "license": "MIT"
+}

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="个人介绍网站 - 广东科学技术职业学院商学院商务数据分析与应用专业">
+  <meta name="keywords" content="个人网站,作品集,商务数据分析,广东科学技术职业学院">
+  <meta name="author" content="商务数据分析与应用专业学生">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="个人介绍网站">
+  <meta property="og:description" content="商务数据分析与应用专业学生个人介绍">
+  <meta property="og:type" content="website">
+  
+  <title>个人介绍网站 | 商务数据分析与应用</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="/src/styles/main.scss">
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">Portfolio</a>
+      
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active">首页</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">关于</a>
+          </li>
+          <li class="nav__item">
+            <a href="#skills" class="nav__link">技能</a>
+          </li>
+          <li class="nav__item">
+            <a href="#projects" class="nav__link">项目</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">联系</a>
+          </li>
+        </ul>
+        
+        <div class="nav__close" id="nav-close">
+          <i class="fas fa-times"></i>
+        </div>
+      </div>
+      
+      <div class="nav__toggle" id="nav-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <div class="hero__data">
+            <p class="hero__subtitle">你好，我是</p>
+            <h1 class="hero__title">数据分析专业学生</h1>
+            <p class="hero__profession">商务数据分析与应用专业</p>
+            <p class="hero__description">
+              广东科学技术职业学院商学院学生，热爱数据分析与可视化，致力于用数据驱动业务决策，探索数据背后的价值。
+            </p>
+            <div class="hero__tags">
+              <span class="tag">数据分析</span>
+              <span class="tag">Python</span>
+              <span class="tag">Excel</span>
+              <span class="tag">SQL</span>
+            </div>
+            <div class="hero__buttons">
+              <a href="#contact" class="button button--primary">联系我</a>
+              <a href="#projects" class="button button--outline">查看作品</a>
+            </div>
+          </div>
+          
+          <div class="hero__image">
+            <div class="hero__img-wrapper">
+              <img src="/assets/images/profile.svg" alt="个人照片" class="hero__img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about__container container">
+        <h2 class="section__title">关于我</h2>
+        <p class="section__subtitle">教育背景与个人简介</p>
+        
+        <div class="about__content">
+          <div class="about__education">
+            <div class="education__card">
+              <div class="education__header">
+                <div class="education__icon">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div class="education__info">
+                  <h3 class="education__school">广东科学技术职业学院</h3>
+                  <p class="education__college">商学院</p>
+                </div>
+              </div>
+              <div class="education__body">
+                <p class="education__major">
+                  <i class="fas fa-graduation-cap"></i>
+                  商务数据分析与应用
+                </p>
+                <p class="education__time">
+                  <i class="fas fa-calendar-alt"></i>
+                  2023年9月 - 2026年6月
+                </p>
+                <div class="education__courses">
+                  <h4>核心课程：</h4>
+                  <ul>
+                    <li>数据分析基础</li>
+                    <li>Python编程</li>
+                    <li>统计学原理</li>
+                    <li>数据可视化</li>
+                    <li>数据库管理</li>
+                    <li>市场调研与分析</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="about__info">
+            <h3 class="about__title">个人简介</h3>
+            <p class="about__text">
+              我是一名热爱数据分析的学生，对数据背后的故事充满好奇。在校期间，我系统学习了数据分析的理论知识和实践技能，能够运用Python、Excel、SQL等工具进行数据处理、分析和可视化。
+            </p>
+            <p class="about__text">
+              我相信数据是新时代的石油，通过科学的数据分析方法，可以帮助企业做出更明智的决策。我期待在未来的职业生涯中，继续深耕数据分析领域，成为一名优秀的数据分析师。
+            </p>
+            <div class="about__stats">
+              <div class="stat__item">
+                <span class="stat__number">3+</span>
+                <span class="stat__label">项目经验</span>
+              </div>
+              <div class="stat__item">
+                <span class="stat__number">10+</span>
+                <span class="stat__label">技能掌握</span>
+              </div>
+              <div class="stat__item">
+                <span class="stat__number">100%</span>
+                <span class="stat__label">学习热情</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+      <div class="skills__container container">
+        <h2 class="section__title">专业技能</h2>
+        <p class="section__subtitle">我的技术栈与熟练程度</p>
+        
+        <div class="skills__content">
+          <!-- 数据分析工具 -->
+          <div class="skills__group">
+            <h3 class="skills__category">
+              <i class="fas fa-chart-bar"></i>
+              数据分析工具
+            </h3>
+            <div class="skills__list">
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-file-excel"></i>
+                  <span class="skill__name">Microsoft Excel</span>
+                  <span class="skill__level">90%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="90"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-chart-pie"></i>
+                  <span class="skill__name">数据可视化</span>
+                  <span class="skill__level">85%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="85"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-table"></i>
+                  <span class="skill__name">数据透视表</span>
+                  <span class="skill__level">88%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="88"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- 编程语言 -->
+          <div class="skills__group">
+            <h3 class="skills__category">
+              <i class="fas fa-code"></i>
+              编程语言
+            </h3>
+            <div class="skills__list">
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fab fa-python"></i>
+                  <span class="skill__name">Python</span>
+                  <span class="skill__level">75%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="75"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-database"></i>
+                  <span class="skill__name">SQL</span>
+                  <span class="skill__level">70%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="70"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-code"></i>
+                  <span class="skill__name">R语言</span>
+                  <span class="skill__level">60%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="60"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- 其他技能 -->
+          <div class="skills__group">
+            <h3 class="skills__category">
+              <i class="fas fa-tools"></i>
+              其他技能
+            </h3>
+            <div class="skills__list">
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-file-powerpoint"></i>
+                  <span class="skill__name">PowerPoint</span>
+                  <span class="skill__level">85%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="85"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-file-word"></i>
+                  <span class="skill__name">Word</span>
+                  <span class="skill__level">90%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="90"></div>
+                </div>
+              </div>
+              <div class="skill__item">
+                <div class="skill__header">
+                  <i class="fas fa-project-diagram"></i>
+                  <span class="skill__name">数据分析思维</span>
+                  <span class="skill__level">80%</span>
+                </div>
+                <div class="skill__bar">
+                  <div class="skill__progress" data-level="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <div class="projects__container container">
+        <h2 class="section__title">项目经历</h2>
+        <p class="section__subtitle">我参与的项目与实践经历</p>
+        
+        <div class="projects__content">
+          <article class="project__card">
+            <div class="project__image">
+              <img src="/assets/images/projects/project1.svg" alt="销售数据分析项目" loading="lazy">
+            </div>
+            <div class="project__data">
+              <h3 class="project__title">销售数据分析项目</h3>
+              <p class="project__description">
+                使用Python和Excel对企业销售数据进行清洗、分析和可视化，发现销售趋势和潜在问题，为管理层决策提供数据支持。
+              </p>
+              <div class="project__tech">
+                <span class="tech__tag">Python</span>
+                <span class="tech__tag">Pandas</span>
+                <span class="tech__tag">Excel</span>
+                <span class="tech__tag">Matplotlib</span>
+              </div>
+              <div class="project__info">
+                <span class="project__time">
+                  <i class="fas fa-calendar"></i> 2024.03 - 2024.06
+                </span>
+                <span class="project__role">
+                  <i class="fas fa-user"></i> 数据分析师
+                </span>
+              </div>
+              <div class="project__links">
+                <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-github"></i> 源码
+                </a>
+                <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-external-link-alt"></i> 报告
+                </a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project__card">
+            <div class="project__image">
+              <img src="/assets/images/projects/project2.svg" alt="市场调研分析" loading="lazy">
+            </div>
+            <div class="project__data">
+              <h3 class="project__title">市场调研分析</h3>
+              <p class="project__description">
+                参与校园周边市场调研项目，设计问卷、收集数据、进行统计分析，最终形成完整的市场调研报告。
+              </p>
+              <div class="project__tech">
+                <span class="tech__tag">Excel</span>
+                <span class="tech__tag">SPSS</span>
+                <span class="tech__tag">问卷设计</span>
+              </div>
+              <div class="project__info">
+                <span class="project__time">
+                  <i class="fas fa-calendar"></i> 2024.09 - 2024.12
+                </span>
+                <span class="project__role">
+                  <i class="fas fa-user"></i> 调研员
+                </span>
+              </div>
+              <div class="project__links">
+                <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-file-pdf"></i> 报告
+                </a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project__card">
+            <div class="project__image">
+              <img src="/assets/images/projects/project3.svg" alt="数据可视化大屏" loading="lazy">
+            </div>
+            <div class="project__data">
+              <h3 class="project__title">数据可视化大屏</h3>
+              <p class="project__description">
+                设计并实现企业数据可视化大屏，实时展示关键业务指标，帮助管理层快速了解业务状况。
+              </p>
+              <div class="project__tech">
+                <span class="tech__tag">Excel</span>
+                <span class="tech__tag">Power BI</span>
+                <span class="tech__tag">数据可视化</span>
+              </div>
+              <div class="project__info">
+                <span class="project__time">
+                  <i class="fas fa-calendar"></i> 2025.01 - 2025.03
+                </span>
+                <span class="project__role">
+                  <i class="fas fa-user"></i> 可视化设计师
+                </span>
+              </div>
+              <div class="project__links">
+                <a href="#" class="project__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fas fa-external-link-alt"></i> 演示
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="contact__container container">
+        <h2 class="section__title">联系方式</h2>
+        <p class="section__subtitle">欢迎与我联系交流</p>
+        
+        <div class="contact__content">
+          <div class="contact__info">
+            <div class="contact__card">
+              <i class="fas fa-envelope contact__icon"></i>
+              <h3 class="contact__title">邮箱</h3>
+              <p class="contact__data">student@example.com</p>
+              <a href="mailto:student@example.com" class="contact__link">
+                发送邮件 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+            
+            <div class="contact__card">
+              <i class="fab fa-github contact__icon"></i>
+              <h3 class="contact__title">GitHub</h3>
+              <p class="contact__data">@wryzxc</p>
+              <a href="https://github.com/wryzxc" class="contact__link" target="_blank" rel="noopener noreferrer">
+                访问主页 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+            
+            <div class="contact__card">
+              <i class="fas fa-school contact__icon"></i>
+              <h3 class="contact__title">学校</h3>
+              <p class="contact__data">广东科学技术职业学院</p>
+              <a href="https://www.gdit.edu.cn" class="contact__link" target="_blank" rel="noopener noreferrer">
+                学校官网 <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__content">
+        <p class="footer__copyright">
+          © 2025 商务数据分析与应用专业学生. All rights reserved.
+        </p>
+        <p class="footer__school">
+          广东科学技术职业学院 · 商学院
+        </p>
+      </div>
+      
+      <div class="footer__social">
+        <a href="https://github.com/wryzxc" class="footer__social-link" target="_blank" rel="noopener noreferrer">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="mailto:student@example.com" class="footer__social-link">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    
+    <a href="#" class="scrollup" id="scrollup">
+      <i class="fas fa-arrow-up"></i>
+    </a>
+  </footer>
+
+  <!-- JavaScript -->
+  <script type="module" src="/src/scripts/main.js"></script>
+</body>
+</html>

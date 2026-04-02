@@ -1,0 +1,172 @@
+// ============================================
+// About - 关于我样式
+// ============================================
+
+.about {
+  padding: $spacing-20 0;
+  background-color: $color-bg;
+  
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: $spacing-12;
+    align-items: start;
+    
+    @include respond-to('mobile') {
+      grid-template-columns: 1fr;
+      gap: $spacing-8;
+    }
+  }
+  
+  &__info {
+    animation: fadeInRight 0.8s ease;
+  }
+  
+  &__title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-6;
+    color: $color-text;
+  }
+  
+  &__text {
+    color: $color-text-light;
+    line-height: $line-height-relaxed;
+    margin-bottom: $spacing-4;
+  }
+  
+  &__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $spacing-6;
+    margin-top: $spacing-8;
+    padding-top: $spacing-8;
+    border-top: 1px solid $color-border;
+    
+    @include respond-to('mobile') {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+  }
+}
+
+// Education Card - 教育背景卡片
+.education {
+  &__card {
+    @include card;
+    padding: $spacing-6;
+    animation: fadeInLeft 0.8s ease;
+  }
+  
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: $spacing-4;
+    margin-bottom: $spacing-6;
+    padding-bottom: $spacing-4;
+    border-bottom: 2px solid $color-bg-secondary;
+  }
+  
+  &__icon {
+    width: 60px;
+    height: 60px;
+    @include flex-center;
+    background-color: rgba($color-primary, 0.1);
+    border-radius: $radius-lg;
+    color: $color-primary;
+    font-size: $font-size-2xl;
+  }
+  
+  &__info {
+    flex: 1;
+  }
+  
+  &__school {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-bold;
+    color: $color-text;
+    margin-bottom: $spacing-1;
+  }
+  
+  &__college {
+    font-size: $font-size-sm;
+    color: $color-text-light;
+  }
+  
+  &__body {
+    // Body styles
+  }
+  
+  &__major,
+  &__time {
+    display: flex;
+    align-items: center;
+    gap: $spacing-2;
+    margin-bottom: $spacing-3;
+    color: $color-text;
+    font-weight: $font-weight-medium;
+    
+    i {
+      color: $color-primary;
+    }
+  }
+  
+  &__courses {
+    margin-top: $spacing-6;
+    padding: $spacing-4;
+    background-color: $color-bg-secondary;
+    border-radius: $radius-md;
+    
+    h4 {
+      font-size: $font-size-sm;
+      font-weight: $font-weight-semibold;
+      color: $color-text;
+      margin-bottom: $spacing-3;
+    }
+    
+    ul {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: $spacing-2;
+      
+      @include respond-to('mobile') {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    li {
+      font-size: $font-size-sm;
+      color: $color-text-light;
+      padding-left: $spacing-4;
+      position: relative;
+      
+      &::before {
+        content: '•';
+        position: absolute;
+        left: 0;
+        color: $color-primary;
+      }
+    }
+  }
+}
+
+// Stats - 统计数据
+.stat {
+  &__item {
+    text-align: center;
+  }
+  
+  &__number {
+    display: block;
+    font-size: $font-size-3xl;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    margin-bottom: $spacing-2;
+  }
+  
+  &__label {
+    font-size: $font-size-sm;
+    color: $color-text-light;
+    font-weight: $font-weight-medium;
+  }
+}
