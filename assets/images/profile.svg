@@ -1,0 +1,12 @@
+<svg width="500" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563EB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="250" cy="250" r="240" fill="url(#grad1)"/>
+  <circle cx="250" cy="200" r="80" fill="#fff"/>
+  <ellipse cx="250" cy="380" rx="120" ry="100" fill="#fff"/>
+  <text x="250" y="480" font-family="Arial, sans-serif" font-size="24" fill="#fff" text-anchor="middle">个人照片</text>
+</svg>

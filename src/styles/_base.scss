@@ -1,0 +1,118 @@
+// ============================================
+// Base - 基础样式
+// ============================================
+
+// Container - 容器
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-4;
+  
+  @include tablet-up {
+    padding: 0 $spacing-6;
+  }
+}
+
+// Section - 区域
+.section {
+  padding: $spacing-16 0;
+}
+
+.section__title {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  text-align: center;
+  margin-bottom: $spacing-2;
+  color: $color-text;
+  
+  @include respond-to('mobile') {
+    font-size: $font-size-2xl;
+  }
+}
+
+.section__subtitle {
+  font-size: $font-size-base;
+  color: $color-text-light;
+  text-align: center;
+  margin-bottom: $spacing-12;
+  
+  @include respond-to('mobile') {
+    margin-bottom: $spacing-8;
+  }
+}
+
+// Main - 主内容区
+.main {
+  overflow-x: hidden;
+}
+
+// Typography - 排版
+h1 {
+  font-size: $font-size-4xl;
+  
+  @include respond-to('mobile') {
+    font-size: $font-size-3xl;
+  }
+}
+
+h2 {
+  font-size: $font-size-3xl;
+  
+  @include respond-to('mobile') {
+    font-size: $font-size-2xl;
+  }
+}
+
+h3 {
+  font-size: $font-size-xl;
+  
+  @include respond-to('mobile') {
+    font-size: $font-size-lg;
+  }
+}
+
+p {
+  margin-bottom: $spacing-4;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+// Utility Classes - 工具类
+.text-center {
+  text-align: center;
+}
+
+.text-primary {
+  color: $color-primary;
+}
+
+.text-muted {
+  color: $color-text-muted;
+}
+
+.bg-primary {
+  background-color: $color-primary;
+}
+
+.bg-secondary {
+  background-color: $color-bg-secondary;
+}
+
+// Animations - 动画类
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+  
+  &.animate-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Screen Reader Only - 仅屏幕阅读器
+.sr-only {
+  @include visually-hidden;
+}

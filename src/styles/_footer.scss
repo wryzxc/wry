@@ -1,0 +1,92 @@
+// ============================================
+// Footer - 页脚样式
+// ============================================
+
+.footer {
+  background-color: $color-text;
+  color: white;
+  padding: $spacing-8 0;
+  
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: $spacing-4;
+    
+    @include respond-to('mobile') {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
+  &__content {
+    // Content wrapper
+  }
+  
+  &__copyright,
+  &__school {
+    font-size: $font-size-sm;
+    opacity: 0.8;
+    margin-bottom: $spacing-1;
+  }
+  
+  &__social {
+    display: flex;
+    gap: $spacing-4;
+  }
+  
+  &__social-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: rgba(white, 0.1);
+    border-radius: $radius-full;
+    font-size: $font-size-lg;
+    color: white;
+    transition: all $transition-fast;
+    
+    &:hover {
+      background-color: $color-primary;
+      transform: translateY(-3px);
+    }
+  }
+}
+
+// Scroll Up Button - 返回顶部按钮
+.scrollup {
+  position: fixed;
+  right: 2rem;
+  bottom: 2rem;
+  width: 48px;
+  height: 48px;
+  background-color: $color-primary;
+  color: white;
+  border-radius: $radius-full;
+  @include flex-center;
+  font-size: $font-size-lg;
+  opacity: 0;
+  visibility: hidden;
+  transition: all $transition-base;
+  box-shadow: $shadow-lg;
+  z-index: $z-index-fixed;
+  
+  &:hover {
+    background-color: $color-primary-dark;
+    transform: translateY(-3px);
+  }
+  
+  &.show-scroll {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  @include respond-to('mobile') {
+    right: 1rem;
+    bottom: 1rem;
+    width: 40px;
+    height: 40px;
+  }
+}

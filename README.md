@@ -1,38 +1,27 @@
 # 个人介绍网站
 
-这是一个基于React和Express的个人介绍网站，用于展示个人信息、技能和项目经历。
+广东科学技术职业学院商学院商务数据分析与应用专业学生个人介绍网站
+
+## 项目简介
+
+这是一个展示个人信息、技能和项目经历的个人作品集网站。
+
+### 功能特点
+
+- 响应式设计，适配多种设备
+- 平滑滚动导航
+- 技能进度条动画
+- 项目卡片展示
+- 联系方式展示
 
 ## 技术栈
 
-- **前端**：React、Vite、CSS3
-- **后端**：Express
-- **版本控制**：Git
+- HTML5
+- CSS3 / Sass
+- JavaScript (ES6+)
+- Vite (构建工具)
 
-## 项目结构
-
-```
-.
-├── src/
-│   ├── App.jsx          # 主应用组件
-│   ├── App.css          # 应用样式
-│   ├── main.jsx         # 应用入口
-│   └── index.css        # 全局样式
-├── server.js            # 后端服务器
-├── package.json         # 项目依赖
-├── vite.config.js       # Vite配置
-├── index.html           # HTML入口
-└── .gitignore           # Git忽略文件
-```
-
-## 功能特性
-
-- 个人信息展示
-- 技能展示
-- 项目经历展示
-- 响应式设计，适配不同屏幕尺寸
-- 前后端分离架构
-
-## 如何运行
+## 快速开始
 
 ### 安装依赖
 
@@ -40,14 +29,10 @@
 npm install
 ```
 
-### 开发模式运行
+### 开发模式
 
 ```bash
-# 启动前端开发服务器
 npm run dev
-
-# 启动后端服务器
-npm start
 ```
 
 ### 构建生产版本
@@ -56,35 +41,33 @@ npm start
 npm run build
 ```
 
-## 访问方式
+### 预览生产版本
 
-- 本地访问：http://localhost:3000
-- GitHub仓库：https://github.com/username/personal-portfolio
-
-## API接口
-
-- `GET /api/user` - 获取用户信息
-
-## 数据结构
-
-```json
-{
-  "name": "张三",
-  "major": "商务数据分析与应用",
-  "school": "广东科学技术职业学院商学院",
-  "bio": "热爱数据分析，擅长使用Python和SQL进行数据处理和分析",
-  "skills": ["Python", "SQL", "Excel", "Tableau", "Power BI"],
-  "projects": [
-    {
-      "name": "电商平台销售数据分析",
-      "description": "使用Python分析电商平台销售数据，发现销售趋势和客户行为模式",
-      "technologies": ["Python", "Pandas", "Matplotlib"]
-    },
-    {
-      "name": "社交媒体用户分析",
-      "description": "分析社交媒体用户数据，为营销策略提供数据支持",
-      "technologies": ["SQL", "Tableau"]
-    }
-  ]
-}
+```bash
+npm run preview
 ```
+
+## 项目结构
+
+```
+personal-portfolio-website/
+├── src/
+│   ├── styles/          # Sass样式文件
+│   ├── scripts/         # JavaScript文件
+│   └── data/            # 数据配置
+├── assets/
+│   ├── images/          # 图片资源
+│   └── fonts/           # 字体文件
+├── dist/                # 构建输出
+├── index.html           # 主页面
+├── package.json         # 项目配置
+└── vite.config.js       # Vite配置
+```
+
+## 作者
+
+广东科学技术职业学院商学院 - 商务数据分析与应用专业
+
+## 许可证
+
+MIT License

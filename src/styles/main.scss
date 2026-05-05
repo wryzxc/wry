@@ -1,0 +1,70 @@
+// ============================================
+// Main Stylesheet - 主样式入口
+// ============================================
+
+// 1. Variables and Mixins - 变量和混入
+@import 'variables';
+@import 'mixins';
+
+// 2. Reset and Base - 重置和基础样式
+@import 'reset';
+@import 'base';
+
+// 3. Components - 组件样式
+@import 'header';
+@import 'hero';
+@import 'about';
+@import 'skills';
+@import 'projects';
+@import 'contact';
+@import 'footer';
+
+// ============================================
+// Additional Global Styles - 额外全局样式
+// ============================================
+
+// Smooth scroll behavior
+html {
+  scroll-behavior: smooth;
+}
+
+// Custom selection color
+::selection {
+  background-color: rgba($color-primary, 0.2);
+  color: $color-primary-dark;
+}
+
+// Focus visible for accessibility
+:focus-visible {
+  outline: 2px solid $color-primary;
+  outline-offset: 2px;
+}
+
+// Reduced motion preference
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+// Print styles
+@media print {
+  .header,
+  .scrollup,
+  .footer__social {
+    display: none;
+  }
+  
+  body {
+    font-size: 12pt;
+  }
+  
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+}

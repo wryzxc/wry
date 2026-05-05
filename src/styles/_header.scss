@@ -1,0 +1,124 @@
+// ============================================
+// Header - 导航栏样式
+// ============================================
+
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: $z-index-fixed;
+  background-color: transparent;
+  transition: all $transition-base;
+  
+  // 滚动时的样式
+  &.scroll-header {
+    background-color: $color-bg;
+    box-shadow: $shadow-md;
+  }
+}
+
+.nav {
+  height: 4rem;
+  @include flex-between;
+  
+  &__logo {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    color: $color-primary;
+    transition: color $transition-fast;
+    
+    &:hover {
+      color: $color-primary-dark;
+    }
+  }
+  
+  &__menu {
+    @include tablet-up {
+      display: flex;
+    }
+  }
+  
+  &__list {
+    display: flex;
+    gap: $spacing-8;
+    
+    @include respond-to('mobile') {
+      flex-direction: column;
+      gap: $spacing-6;
+    }
+  }
+  
+  &__link {
+    font-weight: $font-weight-medium;
+    color: $color-text;
+    position: relative;
+    padding: $spacing-2 0;
+    transition: color $transition-fast;
+    
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: $color-primary;
+      transition: width $transition-base;
+    }
+    
+    &:hover,
+    &.active {
+      color: $color-primary;
+      
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+  
+  &__toggle,
+  &__close {
+    display: none;
+    font-size: $font-size-2xl;
+    color: $color-text;
+    cursor: pointer;
+    transition: color $transition-fast;
+    
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}
+
+// Mobile Menu - 移动端菜单
+@include respond-to('mobile') {
+  .nav__menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+    background-color: $color-bg;
+    padding: $spacing-16 $spacing-6 $spacing-6;
+    box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1);
+    transition: right $transition-base;
+    z-index: $z-index-fixed;
+    
+    &.show-menu {
+      right: 0;
+    }
+  }
+  
+  .nav__toggle,
+  .nav__close {
+    display: block;
+  }
+  
+  .nav__close {
+    position: absolute;
+    top: $spacing-4;
+    right: $spacing-4;
+  }
+}

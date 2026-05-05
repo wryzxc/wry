@@ -1,8 +1,16 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite';
 
 export default defineConfig({
-  // 👇 仓库名必须和GitHub上的仓库名完全一致！你的仓库是wry，所以这么写
-  base: '/wry/',
-  // 其他原有配置保持不变
-})
+  root: './',
+  publicDir: 'assets',
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    sourcemap: false,
+    minify: 'terser'
+  },
+  server: {
+    port: 3000,
+    open: true
+  }
+});
