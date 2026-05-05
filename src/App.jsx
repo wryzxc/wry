@@ -45,6 +45,17 @@ function App() {
 
   return (
     <div className="App">
+      <nav className="navbar">
+        <div className="container">
+          <ul className="nav-links">
+            <li><a href="#about">关于我</a></li>
+            <li><a href="#skills">技能</a></li>
+            <li><a href="#projects">项目经历</a></li>
+            <li><a href="http://8.134.248.43/" target="_blank" rel="noopener noreferrer">Python学练考平台</a></li>
+          </ul>
+        </div>
+      </nav>
+
       <header className="header">
         <div className="container">
           <h1>{userInfo.name}</h1>
